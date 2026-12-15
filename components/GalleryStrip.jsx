@@ -5,10 +5,10 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 const IMGS = [
-  "/images/ambience-5.jpeg",
-  "/images/ambience-6.jpeg",
-  "/images/ambience-7.jpeg",
-  "/images/ambience-8.jpeg",
+  { src: "/images/venue/venue-5.jpg", label: "Out front" },
+  { src: "/images/venue/venue-6.jpg", label: "Wall art" },
+  { src: "/images/venue/venue-7.jpg", label: "The murals" },
+  { src: "/images/venue/venue-8.jpg", label: "Painted by hand" },
 ];
 
 export default function GalleryStrip() {
@@ -42,7 +42,7 @@ export default function GalleryStrip() {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
           >
-            {IMGS.map((src, i) => (
+            {IMGS.map(({ src, label }, i) => (
               <motion.div
                 key={i}
                 className="group relative h-40 w-72 shrink-0 snap-center overflow-hidden rounded-3xl border border-white/12 bg-black/60 shadow-[0_18px_45px_rgba(0,0,0,0.85)] backdrop-blur-xl"
@@ -51,7 +51,7 @@ export default function GalleryStrip() {
               >
                 <Image
                   src={src}
-                  alt={`ambience ${i + 1}`}
+                  alt={label}
                   fill
                   sizes="288px"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -61,7 +61,7 @@ export default function GalleryStrip() {
                 {/* gradient + tiny caption */}
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/5" />
                 <div className="pointer-events-none absolute left-3 bottom-3 rounded-full bg-black/70 px-3 py-1 text-[10px] text-white/80 backdrop-blur-md">
-                  Frame {i + 1}
+                  {label}
                 </div>
               </motion.div>
             ))}

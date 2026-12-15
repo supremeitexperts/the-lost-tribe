@@ -40,10 +40,10 @@ export const FEATURED_DISHES = [
 
 // --- Home: "Ambience" gallery (used by <AmbienceGallery/>) ---
 export const AMBIENCE_IMAGES = [
-  { alt: "Warm, intimate dining room", img: "/images/ambience-1.jpeg" },
-  { alt: "Candle-lit tables with soft bokeh", img: "/images/ambience-2.jpeg" },
-  { alt: "Cozy restaurant interior", img: "/images/ambience-3.jpeg" },
-  { alt: "Evening mood with wood & glass", img: "/images/ambience-4.jpeg" },
+  { alt: "Dining room with painted ceiling", img: "/images/venue/venue-1.jpg" },
+  { alt: "A table full of Tribe favorites", img: "/images/venue/venue-2.jpg" },
+  { alt: "Truck-art booth", img: "/images/venue/venue-3.jpg" },
+  { alt: "Charpai seating out front at night", img: "/images/venue/venue-4.jpg" },
 ];
 
 // Menu from the printed in-store menu (Menu v2), December 2026.

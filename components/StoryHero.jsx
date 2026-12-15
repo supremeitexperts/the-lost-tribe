@@ -17,7 +17,7 @@ const timeline = [
   },
   {
     label: "03 – The ritual",
-    body: "Slow-fire halal dishes, low light, and a menu built for long stories at the table.",
+    body: "Slow-fire halal dishes, bright murals, and a menu built for long stories at the table.",
   },
 ];
 
@@ -28,22 +28,22 @@ const features = [
     body: "Hand-blended spices, slow-fire cooking, visible coals & craft.",
   },
   {
-    tag: "Seasonal Menu",
-    title: "Always a little different.",
-    body: "Local produce and rotating signatures inspired by the season.",
+    tag: "100% Halal",
+    title: "Zabiha, made fresh.",
+    body: "Zabiha halal meat, cooked fresh to order every day.",
   },
   {
-    tag: "Intimate Ambience",
+    tag: "A Room With a Story",
     title: "Built for conversation.",
-    body: "Candlelit warmth, soft bokeh & wood — not harsh ceiling lights.",
+    body: "Hand-painted murals, truck-art booths and charpai seating out front.",
   },
 ];
 
 const vibes = [
   {
-    tag: "LIGHT",
-    title: "Candle, ember & shadow.",
-    body: "Just table lamps, candles and the glow from the open kitchen.",
+    tag: "COLOR",
+    title: "Murals, truck art & charcoal.",
+    body: "Walls painted with village scenes and the glow from the charcoal grill.",
   },
   {
     tag: "SOUND",
@@ -58,10 +58,10 @@ const vibes = [
 ];
 
 const ambienceStrip = [
-  { src: "/images/ambience-1.jpeg", label: "The room" },
-  { src: "/images/ambience-2.jpeg", label: "Table light" },
-  { src: "/images/ambience-3.jpeg", label: "From the coals" },
-  { src: "/images/ambience-4.jpeg", label: "Late night" },
+  { src: "/images/venue/venue-1.jpg", label: "The room" },
+  { src: "/images/venue/venue-2.jpg", label: "The table" },
+  { src: "/images/venue/venue-3.jpg", label: "Truck-art booth" },
+  { src: "/images/venue/venue-4.jpg", label: "Out front at night" },
 ];
 
 const fadeUp = {
@@ -133,7 +133,7 @@ export default function StoryHero() {
               {[
                 "Halal open kitchen",
                 "Slow-fire mains",
-                "Intimate, low-light seating",
+                "Murals & truck-art seating",
               ].map((chip) => (
                 <span
                   key={chip}
@@ -160,23 +160,23 @@ export default function StoryHero() {
             >
               <div className="relative aspect-[4/3] w-full">
                 <Image
-                  src="/images/story-table.jpg"
-                  alt="Candle-lit table inside The Lost Tribe"
+                  src="/images/venue/story-room.jpg"
+                  alt="Dining room inside The Lost Tribe"
                   fill
                   className="object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/35 to-transparent" />
                 <div className="absolute left-4 top-4 rounded-full bg-black/70 px-3 py-1 text-[10px] uppercase tracking-[0.22em] text-white/80">
-                  Late-night service
+                  Open till midnight
                 </div>
               </div>
               <div className="border-t border-white/10 px-5 py-4 text-xs text-white/85">
                 <p className="font-semibold text-amber-200">
-                  “It doesn&apos;t feel like a restaurant. It feels like a
-                  hidden living room.”
+                  “This is hands down the best desi food we have had in the
+                  US!”
                 </p>
                 <p className="mt-1 text-[11px] text-white/60">
-                  — a regular, after their third visit
+                  — Fatima A., Google review
                 </p>
               </div>
             </motion.div>
@@ -189,8 +189,8 @@ export default function StoryHero() {
             >
               <div className="relative h-28 w-full">
                 <Image
-                  src="/images/story-detail.jpeg"
-                  alt="Flames and skewers on the grill"
+                  src="/images/venue/story-karahi.jpg"
+                  alt="Goat karahi from the coals"
                   fill
                   className="object-cover"
                 />
@@ -248,8 +248,8 @@ export default function StoryHero() {
                 nights — relaxed, a little hidden, built around the grill.
               </p>
               <p>
-                Every choice in the space follows that thought: low light
-                instead of spotlights, a halal open kitchen instead of a closed
+                Every choice in the space follows that thought: walls painted
+                with home, a halal open kitchen instead of a closed
                 one, and a menu that encourages sharing rather than rushing to
                 the bill.
               </p>

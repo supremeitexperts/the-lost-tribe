@@ -47,15 +47,14 @@ export default function AmbienceGallery() {
               inside the room
             </p>
             <h2 className="mt-4 text-2xl font-semibold tracking-wide sm:text-3xl md:text-[2.1rem]">
-              Light, smoke &{" "}
+              Color, smoke &{" "}
               <span className="bg-gradient-to-r from-amber-200 via-amber-400 to-rose-300 bg-clip-text text-transparent">
                 a little mystery.
               </span>
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/70 sm:text-base">
-              Low light, soft bokeh, quiet corners and a view of the open
-              kitchen. Scroll through a few frames from the room before you even
-              walk in.
+              Hand-painted murals, truck-art corners and charpai seating out
+              front. A look at the room before you even walk in.
             </p>
           </div>
 

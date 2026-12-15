@@ -5,22 +5,22 @@ import { FadeIn } from "@/components/anim";
 
 const REVIEWS = [
   {
-    q: "A hidden gem.",
-    a: "Every plate felt like a slow ritual — worth the wait.",
-    name: "Sara A.",
-    tag: "Date night",
+    q: "Worth the trip every time.",
+    a: "Hands down one of the best restaurants I have been to in a long while.",
+    name: "Artnizamsphotography",
+    tag: "Family trip",
   },
   {
-    q: "Ambience on point.",
-    a: "Dim, warm, and intimate. Perfect for small groups.",
-    name: "Omar K.",
-    tag: "Friends table",
+    q: "Best of both worlds.",
+    a: "The lamb shank is the best thing, consistent taste every time, very soft.",
+    name: "kashgroup",
+    tag: "Lamb shank pulao",
   },
   {
-    q: "Lamb shank = wow.",
-    a: "Melts in the mouth. Fragrant rice seals it.",
-    name: "Daniel R.",
-    tag: "Signature mains",
+    q: "Best desi food in the US.",
+    a: "Goat mandi, chicken karahi, goat karahi, kheer and gulab jamun.",
+    name: "Fatima A.",
+    tag: "Mandi & karahi",
   },
 ];
 
@@ -56,8 +56,7 @@ export default function ReviewsSection() {
             delay={0.12}
             className="mt-3 text-sm leading-relaxed text-white/70 sm:text-base max-w-2xl mx-auto"
           >
-            A few words from people who&apos;ve already slipped into the ritual
-            — and didn&apos;t really want to leave.
+            Rated 4.6 on Google by more than 300 guests. A few of their words.
           </FadeIn>
         </div>
 
@@ -69,7 +68,7 @@ export default function ReviewsSection() {
                 {/* stars + short title */}
                 <div className="flex items-center justify-between gap-3">
                   <p className="text-xs text-amber-200/90 tracking-[0.18em] uppercase">
-                    ★★★★★
+                    Google review
                   </p>
                   {r.tag && (
                     <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[10px] text-white/70">
@@ -89,7 +88,7 @@ export default function ReviewsSection() {
                 <div className="mt-4 flex items-center justify-between text-xs text-white/55">
                   <span>— {r.name}</span>
                   <span className="text-[10px] uppercase tracking-[0.18em] text-white/40">
-                    verified guest
+                    4.6 ★ on Google
                   </span>
                 </div>
               </article>

@@ -102,7 +102,7 @@ export default function LocationPage() {
                   </span>
                 </div>
                 <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-[10px] font-medium text-emerald-300">
-                  Open from 5 PM
+                  Open 12 PM – 12 AM · Closed Tue
                 </span>
               </div>
 

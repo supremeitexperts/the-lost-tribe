@@ -132,7 +132,7 @@ export default function ReservationsPage() {
             <div className="relative w-full max-w-md overflow-hidden rounded-3xl border border-white/15 bg-black/75 shadow-[0_26px_80px_rgba(0,0,0,0.95)] backdrop-blur-xl">
               <div className="relative aspect-[4/3] overflow-hidden">
                 <Image
-                  src="/images/ambience-1.jpeg"
+                  src="/images/venue/venue-1.jpg"
                   alt="Seating at The Lost Tribe"
                   fill
                   className="object-cover"
@@ -157,7 +157,7 @@ export default function ReservationsPage() {
               <div className="pointer-events-none absolute -right-6 bottom-6 hidden max-w-[170px] rotate-6 overflow-hidden rounded-2xl border border-white/20 bg-black/85 shadow-[0_20px_60px_rgba(0,0,0,0.95)] sm:block">
                 <div className="relative h-24 w-full">
                   <Image
-                    src="/images/ambience-2.jpeg"
+                    src="/images/venue/venue-2.jpg"
                     alt="Warm table lighting"
                     fill
                     className="object-cover"

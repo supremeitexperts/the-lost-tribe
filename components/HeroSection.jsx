@@ -9,7 +9,7 @@ const heroCards = [
   {
     tag: "SIGNATURE DISH",
     title: "Lamb Shank with Qabuli",
-    desc: "Slow-cooked over charcoal, qabuli rice & toasted nuts.",
+    desc: "Fall-off-the-bone lamb shank on qabuli rice with kishmish & carrot.",
     accent: "limited plates every night",
   },
   {
@@ -49,7 +49,7 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0 will-change-transform"
         style={{ y: bgY }}
       >
-        <div className="h-full w-full scale-105 bg-[url('/images/hero-table.jpg')] bg-cover bg-center opacity-70" />
+        <div className="h-full w-full scale-105 bg-[url('/images/venue/hero-mix-grill.jpg')] bg-cover bg-center opacity-70" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black" />
       </motion.div>
 
@@ -73,9 +73,9 @@ export function HeroSection() {
               <span className="block text-amber-300">RITUAL</span>
             </h1>
             <p className="max-w-lg text-sm leading-relaxed text-neutral-200/80 md:text-base">
-              Candle-lit tables, slow-fire halal dishes, and a room that hums
-              like a secret. The Lost Tribe turns every dinner into a story
-              whispered in low light.
+              100% halal Pakistani & Bangladeshi cooking over real charcoal,
+              in a room painted with murals and truck art. Lamb shank pulao,
+              sizzling karahi and mix grill feasts, made fresh in Upper Darby.
             </p>
           </div>
 

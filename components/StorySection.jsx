@@ -20,8 +20,8 @@ export function StorySection() {
         <div className="mt-10 grid gap-4 sm:grid-cols-3">
           {[
             ["Open Kitchen", "Hand-blended spices, slow fire cooking."],
-            ["Seasonal Menu", "Local produce, rotating signatures."],
-            ["Intimate Ambience", "Warm candlelight, soft bokeh & wood."],
+            ["100% Halal", "Zabiha halal meat, cooked fresh every day."],
+            ["A Room With a Story", "Murals, truck art & charpai seating."],
           ].map(([t, d], i) => (
             <FadeIn key={i} delay={0.15 + i * 0.07} className="rounded-2xl border border-white/10 bg-white/5 p-5">
               <h4 className="font-semibold">{t}</h4>

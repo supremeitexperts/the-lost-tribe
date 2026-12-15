@@ -25,7 +25,7 @@ export default function ChefNoteSection() {
           </h2>
 
           <p className="mt-4 text-sm leading-relaxed text-white/75 sm:text-base">
-            We lean on patient cooking, balanced spice and seasonal produce.
+            We lean on patient cooking, balanced spice and 100% zabiha halal meat.
             Every pot sits on the fire longer than it needs to — so when it
             lands on the table, it tastes like it&apos;s always been meant to be
             shared.

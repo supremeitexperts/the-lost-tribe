@@ -96,6 +96,13 @@ export function MainFooter() {
                       Directions: <span className="text-white">Open Maps</span>
                     </a>
                   ) : null}
+
+                  {(site.hours || []).map((h) => (
+                    <p key={h} className="text-white/60">{h}</p>
+                  ))}
+                  <p className="text-white/60">
+                    Catering available · 1–2 days&apos; notice
+                  </p>
                 </div>
               </div>
             </FadeIn>
