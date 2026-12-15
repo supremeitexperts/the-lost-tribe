@@ -50,7 +50,7 @@ export function MainHeader() {
       className={cx(
         "fixed inset-x-0 top-0 z-40 transition",
         scrolled
-          ? "backdrop-blur bg-black/55 border-b border-white/10"
+          ? "backdrop-blur bg-black/85 border-b border-white/10"
           : "bg-transparent"
       )}
     >
