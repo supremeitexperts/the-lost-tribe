@@ -40,7 +40,7 @@ export default function LocationPage() {
       addressCountry: "US",
     },
     url: "https://the-lost-tribe.vercel.app",
-    sameAs: [GMAPS_PLACE],
+    sameAs: [GMAPS_PLACE, site.instagram],
   };
 
   return (
@@ -102,7 +102,7 @@ export default function LocationPage() {
                   </span>
                 </div>
                 <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-[10px] font-medium text-emerald-300">
-                  Open 12 PM – 12 AM · Closed Tue
+                  Open every day 10 AM – 12 AM
                 </span>
               </div>
 

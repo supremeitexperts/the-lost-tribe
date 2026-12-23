@@ -46,8 +46,7 @@ export default function LocationSection() {
               {(site.hours?.length
                 ? site.hours
                 : [
-                    "Wed–Mon: 12:00 PM – 12:00 AM",
-                    "Tuesday: Closed",
+                    "Open every day: 10:00 AM – 12:00 AM",
                   ]
               ).map((h) => (
                 <li key={h}>{h}</li>
