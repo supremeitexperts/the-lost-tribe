@@ -49,6 +49,17 @@ export default function ContactPage() {
             <MapPin className="h-4 w-4" />
             Directions
           </a>
+
+          {site.instagram ? (
+            <a
+              href={site.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/40 px-6 py-3 text-xs font-medium text-white/90 backdrop-blur hover:bg-white/10"
+            >
+              Instagram {site.instagramHandle}
+            </a>
+          ) : null}
         </div>
       </section>
 

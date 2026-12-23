@@ -77,6 +77,20 @@ export default function LocationSection() {
               </a>
             </p>
 
+            {site.instagram ? (
+              <p className="mt-1 text-sm text-white/70">
+                Instagram:&nbsp;
+                <a
+                  href={site.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-amber-300/70 underline-offset-2 hover:no-underline"
+                >
+                  {site.instagramHandle}
+                </a>
+              </p>
+            ) : null}
+
             <div className="mt-4 flex flex-wrap gap-3">
               <a
                 href={MAP_LINK}

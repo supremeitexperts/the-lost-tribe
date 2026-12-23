@@ -198,6 +198,20 @@ export default function LocationPage() {
                   </a>
                 </p>
 
+                {site.instagram ? (
+                  <p>
+                    Instagram:{" "}
+                    <a
+                      href={site.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-amber-300 hover:underline"
+                    >
+                      {site.instagramHandle}
+                    </a>
+                  </p>
+                ) : null}
+
                 <p className="text-xs text-muted-foreground">
                   For same-day reservations, calling is fastest.
                 </p>
