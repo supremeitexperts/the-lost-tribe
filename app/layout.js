@@ -7,7 +7,7 @@ export const metadata = {
   metadataBase: new URL("https://www.thelosttribeusa.com"),
   title: "The Lost Tribe | Halal Pakistani & Bangladeshi Restaurant in Upper Darby, PA",
   description:
-    "100% halal Pakistani & Bangladeshi restaurant in Upper Darby, PA. Lamb shank pulao, kachi biryani, karahi, charcoal BBQ, mix grill feasts and Royal Mandi. Open Wed–Mon 12 PM–12 AM. Catering available.",
+    "100% halal Pakistani & Bangladeshi restaurant in Upper Darby, PA. Lamb shank pulao, kachi biryani, karahi, charcoal BBQ, mix grill feasts and Royal Mandi. Open every day 10 AM–12 AM. Catering available.",
   openGraph: {
     title: "The Lost Tribe | Halal Restaurant in Upper Darby, PA",
     description:
@@ -27,6 +27,7 @@ const restaurantJsonLd = {
   telephone: "+1-610-862-6680",
   servesCuisine: ["Pakistani", "Bangladeshi", "Halal"],
   priceRange: "$$",
+  sameAs: ["https://www.instagram.com/thelosttribeeats"],
   menu: "https://www.thelosttribeusa.com/menu",
   acceptsReservations: "True",
   image: "https://www.thelosttribeusa.com/images/menu2/mix-grill.jpg",
@@ -42,8 +43,8 @@ const restaurantJsonLd = {
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Wednesday", "Thursday", "Friday", "Saturday", "Sunday", "Monday"],
-      opens: "12:00",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "10:00",
       closes: "23:59",
     },
   ],

@@ -100,6 +100,16 @@ export function MainFooter() {
                   {(site.hours || []).map((h) => (
                     <p key={h} className="text-white/60">{h}</p>
                   ))}
+                  {site.instagram ? (
+                    <a
+                      href={site.instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block text-white/80 hover:text-white"
+                    >
+                      Instagram: <span className="text-white">{site.instagramHandle}</span>
+                    </a>
+                  ) : null}
                   <p className="text-white/60">
                     Catering available · 1–2 days&apos; notice
                   </p>
